@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="@color/light_blue">
+
+    <ImageView
+        android:id="@+id/testImage"
+        android:layout_width="match_parent"
+        android:layout_height="350dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/test_pattern1"/>
+
+    <Button
+        android:id="@+id/btnOption1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="I SEE THICKER OR THINNER LINES, OR LIGHTER OR DARKER LINES"
+        android:backgroundTint="@color/white"
+        android:textColor="@color/highlightBackground"
+        android:layout_margin="10dp"/>
+
+    <Button
+        android:id="@+id/btnOption2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="I SEE DISTORTED OR BLURRED LINES"
+        android:backgroundTint="@color/white"
+        android:textColor="@color/highlightBackground"
+        android:layout_margin="10dp"/>
+
+    <Button
+        android:id="@+id/btnOption3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="I CAN SEE THE LINES NORMALLY"
+        android:backgroundTint="@color/white"
+        android:textColor="@color/highlightBackground"
+        android:layout_margin="10dp"/>
+</LinearLayout>

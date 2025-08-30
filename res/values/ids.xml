@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="decibelLevelTextView" type="id"/>
+    <!-- Add other IDs here if needed -->
+</resources>

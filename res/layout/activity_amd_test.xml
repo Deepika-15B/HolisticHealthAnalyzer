@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:gravity="center">
+
+    <ImageView
+        android:id="@+id/amslerGrid"
+        android:layout_width="250dp"
+        android:layout_height="250dp"
+        android:src="@drawable/amsler_grid"
+        android:contentDescription="Amsler Grid for AMD Test" />
+
+    <Button
+        android:id="@+id/btnLeftEye"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Test Left Eye (Close Right Eye)" />
+
+    <Button
+        android:id="@+id/btnRightEye"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Test Right Eye (Close Left Eye)" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Do you see any distortions?"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:paddingTop="10dp" />
+
+    <RadioGroup
+        android:id="@+id/distortionGroup"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <RadioButton
+            android:id="@+id/rbYes"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Yes" />
+
+        <RadioButton
+            android:id="@+id/rbNo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="No" />
+    </RadioGroup>
+
+    <Button
+        android:id="@+id/btnSubmit"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Submit Test Results" />
+
+</LinearLayout>

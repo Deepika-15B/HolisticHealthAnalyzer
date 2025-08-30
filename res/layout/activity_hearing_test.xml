@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#20B2AA">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Display current decibel level -->
+        <TextView
+            android:id="@+id/decibelLevelTextView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Current Decibel Level: 70 dB"
+            android:textSize="18sp"
+            android:layout_marginBottom="16dp" />
+        <TextView
+            android:id="@+id/results_text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="16dp"
+            android:textSize="16sp"
+            android:lineSpacingExtra="4dp"
+            android:textColor="@android:color/black"
+            android:scrollbars="vertical" />
+
+        <!-- Buttons for hearing test actions -->
+        <Button
+            android:id="@+id/heardButton"
+            android:layout_width="330dp"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:text="Heard" />
+
+        <!-- Navigation buttons -->
+
+        <Button
+            android:id="@+id/notHeardButton"
+            android:layout_width="338dp"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:text="Not Heard" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+
+        <Button
+            android:id="@+id/dashboardButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Dashboard"
+            android:layout_marginBottom="8dp" />
+
+        <Button
+            android:id="@+id/educationalContentButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Educational Content"
+            android:layout_marginBottom="8dp" />
+
+        <Button
+            android:id="@+id/gameButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Game"
+            android:layout_marginBottom="8dp" />
+
+
+        <Button
+            android:id="@+id/audiometryTestButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Audiometry Test"
+            android:layout_marginBottom="8dp" />
+
+        <Button
+            android:id="@+id/schoolIntegrationButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="School Integration" />
+        <!-- Add a toggle button or switch for dark mode -->
+        <Button
+            android:id="@+id/toggleThemeButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Switch Theme"
+            android:layout_marginTop="16dp" />
+
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+        </ScrollView>
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="#FFBB86FC">
+
+    <!-- Background Color -->
+    <TextView
+        android:id="@+id/title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Welcome to the Hearing Test App"
+        android:textSize="24sp"
+        android:textColor="@android:color/white"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="20dp"/>
+
+    <!-- Decorative Image -->
+
+    <!-- Start Test Button -->
+
+    <ImageView
+        android:id="@+id/logo_image"
+        android:layout_width="395dp"
+        android:layout_height="361dp"
+        android:layout_below="@id/title"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginTop="232dp"
+        android:layout_marginEnd="0dp"
+        android:layout_marginBottom="55dp"
+        android:contentDescription="Decorative ear icon"
+        android:src="@drawable/ear_icon" />
+
+    <Button
+        android:id="@+id/start_test_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="138dp"
+        android:layout_marginEnd="143dp"
+        android:backgroundTint="@color/button_color"
+        android:text="Start Test"
+        android:textColor="@android:color/white" />
+
+    <Button
+        android:id="@+id/logout_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/start_test_button"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="16dp"
+        android:backgroundTint="@color/button_color"
+        android:text="Logout"
+        android:textColor="@android:color/white" />
+
+</RelativeLayout>

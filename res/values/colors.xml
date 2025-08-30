@@ -1,0 +1,28 @@
+<resources>
+    <!-- General Colors -->
+    <color name="background_color">#121212</color>
+    <color name="primaryTextColor">#E0E0E0</color>
+    <color name="inputTextColor">#000000</color>
+    <color name="colorPrimary">#FF6200EE</color>
+    <color name="white">#FFFFFF</color>
+    <color name="button_color">#BB86FC</color>
+    <color name="background_color_dark">#000000</color>
+    <!-- Standardize to camelCase -->
+    <color name="gray">#B0B0B0</color>
+
+    <!-- Button Colors -->
+    <color name="buttonHeardColor">#388E3C</color> <!-- Dark Green -->
+    <color name="buttonNotHeardColor">#C62828</color> <!-- Dark Red -->
+    <color name="buttonTextColor">#000000</color>
+    <color name="buttonColor">#BB86FC</color> <!-- Fixed name consistency -->
+
+    <!-- Theme Colors -->
+    <color name="primaryColor">#FF6200EE</color> <!-- Keep Android convention -->
+    <color name="colorPrimaryDark">#3700B3</color>
+    <color name="colorAccent">#FF3700B3</color>
+    <color name="linkcolor">#03DAC5</color>
+
+    <!-- Background Colors -->
+    <color name="backgroundColor">#FFFFFF</color> <!-- Main background color -->
+    <color name="highlightBackground">#FF4081</color> <!-- Renamed for clarity -->
+</resources>
